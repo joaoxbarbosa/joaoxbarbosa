@@ -1,6 +1,6 @@
 <div align="center">
 
-Hi, I'm Joao and am working on intelligence @ stanford
+Hi, I'm Joao and I am working on intelligence @ stanford
 
 <a href="https://github.com/HazyResearch"><img src="https://avatars.githubusercontent.com/u/2165246?v=4&s=56" height="28" align="absmiddle" alt="" /><img src="https://img.shields.io/badge/HazyResearch-1f2937?style=for-the-badge" height="28" align="absmiddle" alt="HazyResearch" /></a>&nbsp;
 <a href="https://github.com/ScalingIntelligence"><img src="https://avatars.githubusercontent.com/u/171742855?v=4&s=56" height="28" align="absmiddle" alt="" /><img src="https://img.shields.io/badge/Scaling_Intelligence_Lab-0ea5e9?style=for-the-badge" height="28" align="absmiddle" alt="Scaling Intelligence Lab" /></a>&nbsp;
