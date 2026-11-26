@@ -16,7 +16,7 @@ Undergrad at Stanford studying CS (AI track) and math. Member of [HazyResearch](
 
 **[LLM Watermarking](https://github.com/joaoxbarbosa/ripple-watermarking)**: open-source watermarking tool for LLM-generated text.
 
-**[Oncafari Bushmen](https://oncafari-bushmen.github.io/oncafari-bushmen/)**: computer vision pipeline for wildlife monitoring, built on SpeciesNet and MegaDetector.
+**[Onçafari Bushmen](https://oncafari-bushmen.github.io/oncafari-bushmen/)**: computer vision pipeline for wildlife monitoring, built on SpeciesNet and MegaDetector.
 
 **License Plate Recognition**: detection and OCR pipeline for real-world plates.
 
